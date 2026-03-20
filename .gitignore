@@ -1,0 +1,19 @@
+# Build directories
+cpp_engine/build/
+cpp_engine/build_codex/
+
+# Python cache and virtual environment
+python_bindings/__pycache__/
+venv/
+
+# Native build outputs copied into Python bindings
+python_bindings/*.dll
+python_bindings/*.pdb
+python_bindings/*.ilk
+python_bindings/*.lib
+python_bindings/*.exp
+
+# General generated files
+*.pyc
+*.obj
+*.a
