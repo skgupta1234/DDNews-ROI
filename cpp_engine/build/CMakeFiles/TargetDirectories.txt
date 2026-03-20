@@ -1,0 +1,3 @@
+D:/New folder/ROI BASE/cpp_engine/build/CMakeFiles/video_engine.dir
+D:/New folder/ROI BASE/cpp_engine/build/CMakeFiles/edit_cache.dir
+D:/New folder/ROI BASE/cpp_engine/build/CMakeFiles/rebuild_cache.dir

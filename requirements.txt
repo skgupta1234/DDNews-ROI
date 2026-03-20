@@ -1,0 +1,27 @@
+# Core GUI
+PyQt6>=6.5.0
+
+# Scientific computing
+numpy>=1.24.0
+
+# Image processing
+opencv-python>=4.8.0
+
+# Build tools
+pyinstaller>=5.13.0
+
+# System monitoring
+psutil>=5.9.0
+
+# Development tools
+black>=23.0.0
+pylint>=2.17.0
+pytest>=7.3.0
+mypy>=1.0.0
+
+# Optional: For better performance
+# numba>=0.57.0
+# cupy-cuda11x>=12.0.0  # For CUDA 11.x
+
+# Testing without hardware
+# (mock engine is built-in)

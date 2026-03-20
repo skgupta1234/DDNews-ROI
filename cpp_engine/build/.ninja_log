@@ -1,0 +1,12 @@
+# ninja log v6
+1589	2489	7956124609335798	video_engine.lib	dc271bb4dc2d84dc
+1589	2489	7956124609335798	D:/New folder/ROI BASE/python_bindings/video_engine.dll	dc271bb4dc2d84dc
+610	1587	7956124591365581	CMakeFiles/video_engine.dir/video_engine.cpp.obj	91520fe078815869
+604	1400	7956124591285576	CMakeFiles/video_engine.dir/frame_buffer.cpp.obj	4f6af351780a1584
+618	963	7956124591435580	CMakeFiles/video_engine.dir/DeckLinkAPI_i.c.obj	70376034579a05fc
+2	580	7956124590935580	D:/New folder/ROI BASE/cpp_engine/build/DeckLinkAPI_i.c	fbacb1a2c52b6f9c
+2	580	7956124590935580	D:/New folder/ROI BASE/cpp_engine/build/DeckLinkAPI.h	fbacb1a2c52b6f9c
+2	580	7956124590935580	DeckLinkAPI_i.c	fbacb1a2c52b6f9c
+584	1384	7956124591225583	CMakeFiles/video_engine.dir/screen_capture.cpp.obj	e5dd09d7f9dc1f8
+2	580	7956124590935580	DeckLinkAPI.h	fbacb1a2c52b6f9c
+2	170	7956137118204731	build.ninja	c847cbc2b55471dc

@@ -1,0 +1,12 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/venv/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "python.condaPath": "",
+    "python.pipenvPath": "",
+    "python.poetryPath": "",
+    "python.venvPath": "${workspaceFolder}/venv",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/python_bindings"
+    ]
+}
